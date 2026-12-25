@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="templane-logo-white.svg">
-  <img src="templane-logo-ink.svg" alt="Templane" width="280">
+  <img src="templane-logo-blue.svg" alt="Templane" width="280">
 </picture>
 
 Website templates you can make your own. They're built with Next.js, Tailwind CSS and Bootstrap, and you can buy them on ThemeForest.
